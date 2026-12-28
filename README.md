@@ -1,2 +1,3 @@
-# medyalink-portal
-MedyaLink ile yayınlanan medya yükleme portalı ve CDN
+# Orar MedyaLink Portalı
+
+MedyaLink ile yayınlanan resim ve video yükleme portalı.
